@@ -1,8 +1,9 @@
 {
-  "name": "bhadex-tools",
-  "version": "1.0.0",
-  "private": true,
-  "description": "BHADEX TOOLS - futuristic online productivity tools platform",
-  "scripts": { "start": "node server.js" },
-  "dependencies": { "express": "^4.21.2" }
+  "name":"bhadex-tools",
+  "version":"1.1.0",
+  "private":true,
+  "description":"BHADEX TOOLS - futuristic online productivity tools platform",
+  "engines":{"node":">=20"},
+  "scripts":{"start":"node server.js"},
+  "dependencies":{"express":"^4.21.2"}
 }
